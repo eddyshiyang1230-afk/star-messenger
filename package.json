@@ -1,0 +1,19 @@
+{
+  "name": "open-town-3d",
+  "version": "1.0.0",
+  "description": "3D 可奔跑开放小镇 - Three.js 第三人称探索",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "make-avatar": "node scripts/make-avatar.mjs"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

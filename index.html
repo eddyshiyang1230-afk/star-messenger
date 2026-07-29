@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Little Messenger · 星球信使</title>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <div id="hud">
+      <div class="crosshair"></div>
+
+      <div id="quest">
+        <div class="q-title">✉ 星球信使</div>
+        <div class="q-line">已送达 <b><span id="doneCount">0</span> / <span id="totalCount">3</span></b></div>
+        <div class="q-tip" id="questTip">找到头顶发光的居民，接下信件</div>
+        <div class="q-carry hidden" id="carry">📨 携带信件 → 送给 <b id="carryTo"></b></div>
+      </div>
+
+      <div id="stats"><span id="phase">白昼</span> · <span id="speed">0.0</span> m/s · <span id="fps">60</span> fps</div>
+      <div id="minimap"><canvas id="mm" width="170" height="170"></canvas></div>
+
+      <div id="prompt" class="hidden"><b>E</b> <span id="promptText">交谈</span></div>
+
+      <div id="dialogue" class="hidden">
+        <div class="d-name" id="dName"></div>
+        <div class="d-text" id="dText"></div>
+        <div class="d-next">▾ 按 <b>E</b> 或 点击 继续</div>
+      </div>
+
+      <div id="toast" class="hidden"></div>
+
+      <div id="customize" class="hidden">
+        <div class="cz-title">✦ 装扮信使</div>
+        <div id="czRows"></div>
+        <div class="cz-actions">
+          <button id="czRandom">随机</button>
+          <button id="czClose">完成 (C)</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="lock-overlay">
+      <div class="panel">
+        <div class="logo">✉</div>
+        <h1>星球信使</h1>
+        <p class="subtitle">Little Messenger</p>
+        <p class="desc">一颗小小的星球，几位等待消息的居民。<br />在球面上奔跑、冲刺、跳跃，接下信件，穿过山海把它们送到。</p>
+        <button id="start">降落星球</button>
+        <p class="controls"><b>WASD</b> 移动 · <b>Shift</b> 冲刺 · <b>空格</b> 跳 · <b>E</b> 交谈 · <b>C</b> 换装 · <b>鼠标</b> 视角</p>
+      </div>
+    </div>
+
+    <div id="win-overlay" class="hidden">
+      <div class="panel">
+        <div class="logo win">✧</div>
+        <h1>信已抵达</h1>
+        <p class="desc" id="winText"></p>
+        <button id="replay">再送一轮</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
