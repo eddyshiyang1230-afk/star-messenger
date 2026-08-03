@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "make-avatar": "node scripts/make-avatar.mjs"
+    "make-avatar": "node scripts/make-avatar.mjs",
+    "deploy": "bash scripts/deploy.sh"
   },
   "dependencies": {
     "three": "^0.160.0"
